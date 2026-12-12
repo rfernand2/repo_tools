@@ -1,0 +1,1 @@
+agy --model gemini-4-neon %*

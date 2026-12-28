@@ -62,6 +62,7 @@ call :sync video_player https://github.com/rfernand2/video_player.git
 call :sync yellowsunsystems https://github.com/rfernand2/yellowsunsystems
 call :sync books\berkeley_majors https://github.com/rf-books/berkeley_majors.git
 call :sync books\book_project2 https://github.com/rf-books/book_project2.git
+call :sync books\cal_poly_majors https://github.com/rf-books/cal_poly_majors.git
 call :sync books\delina_delaney https://github.com/rf-books/delina_delaney.git
 call :sync books\delina_delaney_modern https://github.com/rf-books/delina_delaney_modern.git
 call :sync books\franklin_book https://github.com/rf-books/franklin_book
@@ -73,7 +74,6 @@ call :sync books\love_in_excess https://github.com/rf-books/love_in_excess.git
 call :sync books\marine_layer https://github.com/rf-books/marine_layer.git
 call :sync books\modern_castle https://github.com/rf-books/modern_castle.git
 call :sync books\my_brilliant_career https://github.com/rf-books/my_brilliant_career.git
-call :sync books\old_cal_poly_majors https://github.com/rf-books/cal_poly_majors.git
 call :sync books\rom_com_books https://github.com/rf-books/rom_com_books.git
 call :sync books\the_castle_of_wolfenbach https://github.com/rf-books/the_castle_of_wolfenbach.git
 call :sync videos\one_piece_wot https://github.com/rfernand2/one_piece_wot.git
@@ -115,7 +115,6 @@ REM   on_the_beach
 REM   orig_solitaire
 REM   output
 REM   test_books
-REM   books\cal_poly_majors
 REM   books\personalized
 REM   books\public_domain
 REM   books\wrong_side_of_road

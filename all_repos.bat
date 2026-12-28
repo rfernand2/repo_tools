@@ -59,6 +59,7 @@ call :sync support_agent https://github.com/rfernand2/support_agent.git
 call :sync vibe_wrangler https://github.com/rfernand2/vibe_wrangler.git
 call :sync video_player https://github.com/rfernand2/video_player.git
 call :sync yellowsunsystems https://github.com/rfernand2/yellowsunsystems
+call :sync apps\university_of_you https://github.com/rf-apps/university_of_you.git
 call :sync books\berkeley_majors https://github.com/rf-books/berkeley_majors.git
 call :sync books\book_project2 https://github.com/rf-books/book_project2.git
 call :sync books\cal_poly_majors https://github.com/rf-books/cal_poly_majors.git
@@ -76,7 +77,6 @@ call :sync books\my_brilliant_career https://github.com/rf-books/my_brilliant_ca
 call :sync books\rom_com_books https://github.com/rf-books/rom_com_books.git
 call :sync books\the_castle_of_wolfenbach https://github.com/rf-books/the_castle_of_wolfenbach.git
 call :sync videos\one_piece_wot https://github.com/rfernand2/one_piece_wot.git
-call :sync videos\relearning_the_world https://github.com/rfernand2/relearning-the-world.git
 call :sync videos\thunder_comic https://github.com/rf-videos/thunder_comic.git
 
 echo.

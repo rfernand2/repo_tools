@@ -39,7 +39,6 @@ call :sync monaco https://github.com/rfernand2/monaco.git
 call :sync money_tracker https://github.com/rfernand2/money_tracker.git
 call :sync mouse_track https://github.com/rfernand2/mouse_track
 call :sync narrator https://github.com/rfernand2/narrator.git
-call :sync old_book_factory https://github.com/rfernand2/book_factory.git
 call :sync pencil https://github.com/rfernand2/pencil.git
 call :sync portfolio_trader https://github.com/rfernand2/portfolio_trader.git
 call :sync portfolios https://github.com/rfernand2/portfolios.git

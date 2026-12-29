@@ -30,7 +30,6 @@ call :sync games\blackjack2 https://github.com/rlf-games/blackjack2.git
 call :sync apps\home_projects https://github.com/rlf-apps/home_projects.git
 call :sync apps\house_memory https://github.com/rlf-apps/house_memory.git
 call :sync apps\house_ranker https://github.com/rlf-apps/house_ranker.git
-call :sync how_to https://github.com/rfernand2/how_to.git
 call :sync apps\lang_learn https://github.com/rlf-apps/lang_learn.git
 call :sync apps\learn_to_draw https://github.com/rlf-apps/learn_to_draw.git
 call :sync lite_services https://github.com/rfernand2/lite_services.git
@@ -54,12 +53,15 @@ call :sync games\solitaire https://github.com/rlf-games/solitaire
 call :sync apps\speed_tracker https://github.com/rlf-apps/speed_tracker.git
 call :sync games\star_dash https://github.com/rlf-games/star_dash.git
 call :sync apps\step_right https://github.com/rlf-apps/step_right.git
-call :sync studio https://github.com/rfernand2/studio
+call :sync obsolete\studio https://github.com/rfernand2/studio
 call :sync apps\support_agent https://github.com/rlf-apps/support_agent.git
 call :sync apps\vibe_wrangler https://github.com/rlf-apps/vibe_wrangler.git
 call :sync apps\video_player https://github.com/rlf-apps/video_player.git
 call :sync apps\yellowsunsystems https://github.com/rlf-apps/yellowsunsystems
 call :sync apps\university_of_you https://github.com/rlf-apps/university_of_you.git
+call :sync apps\NeuralNetCepts https://github.com/rlf-apps/NeuralNetCepts.git
+call :sync apps\rebanes_ruminations https://github.com/rlf-apps/rebanes_ruminations.git
+call :sync apps\storybook https://github.com/rlf-apps/storybook.git
 call :sync books\berkeley_majors https://github.com/rlf-books/berkeley_majors.git
 call :sync books\book_project2 https://github.com/rlf-books/book_project2.git
 call :sync books\cal_poly_majors https://github.com/rlf-books/cal_poly_majors.git
@@ -69,6 +71,7 @@ call :sync books\franklin_book https://github.com/rlf-books/franklin_book
 call :sync books\franklin_shorts https://github.com/rlf-books/franklin_shorts.git
 call :sync books\girl_from_pismo https://github.com/rlf-books/girl_from_pismo.git
 call :sync books\gone_with_the_wind https://github.com/rlf-books/gone_with_the_wind.git
+call :sync books\knowledge_books https://github.com/rlf-books/knowledge_books.git
 call :sync books\lighthouse_keeper https://github.com/rlf-books/lighthouse_keeper.git
 call :sync books\love_in_excess https://github.com/rlf-books/love_in_excess.git
 call :sync books\marine_layer https://github.com/rlf-books/marine_layer.git
@@ -76,6 +79,7 @@ call :sync books\modern_castle https://github.com/rlf-books/modern_castle.git
 call :sync books\my_brilliant_career https://github.com/rlf-books/my_brilliant_career.git
 call :sync books\rom_com_books https://github.com/rlf-books/rom_com_books.git
 call :sync books\the_castle_of_wolfenbach https://github.com/rlf-books/the_castle_of_wolfenbach.git
+call :sync books\washington_book https://github.com/rlf-books/washington_book.git
 call :sync videos\one_piece_wot https://github.com/rfernand2/one_piece_wot.git
 call :sync videos\thunder_comic https://github.com/rlf-videos/thunder_comic.git
 

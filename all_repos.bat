@@ -32,7 +32,7 @@ call :sync apps\house_memory https://github.com/rlf-apps/house_memory.git
 call :sync apps\house_ranker https://github.com/rlf-apps/house_ranker.git
 call :sync apps\lang_learn https://github.com/rlf-apps/lang_learn.git
 call :sync apps\learn_to_draw https://github.com/rlf-apps/learn_to_draw.git
-call :sync lite_services https://github.com/rfernand2/lite_services.git
+call :sync obsolete\lite_services https://github.com/rfernand2/lite_services.git
 call :sync apps\media_tracker https://github.com/rlf-apps/media_tracker.git
 call :sync apps\monaco https://github.com/rlf-apps/monaco.git
 call :sync apps\money_tracker https://github.com/rlf-apps/money_tracker.git
@@ -81,7 +81,9 @@ call :sync books\rom_com_books https://github.com/rlf-books/rom_com_books.git
 call :sync books\the_castle_of_wolfenbach https://github.com/rlf-books/the_castle_of_wolfenbach.git
 call :sync books\washington_book https://github.com/rlf-books/washington_book.git
 call :sync videos\one_piece_wot https://github.com/rfernand2/one_piece_wot.git
+call :sync videos\thunder https://github.com/rlf-videos/thunder.git
 call :sync videos\thunder_comic https://github.com/rlf-videos/thunder_comic.git
+call :sync videos\unreal_thunder https://github.com/rlf-videos/unreal_thunder.git
 
 echo.
 if %FAILED%==0 (echo All repos up to date.) else (echo %FAILED% repo^(s^) need attention - see the output above.)
